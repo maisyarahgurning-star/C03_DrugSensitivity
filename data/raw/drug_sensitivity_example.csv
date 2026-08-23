@@ -1,0 +1,25 @@
+Compound,Target,CellLine,CancerType,Subtype,IC50_uM,R_squared,FitStatus,DataClassification
+ML210,GPX4,MCF-7,Breast Cancer,Luminal A,3.2494,0.9975,success,synthetic_teaching_example
+ML210,GPX4,MDA-MB-231,Breast Cancer,Triple-negative,0.1820,0.9821,success,synthetic_teaching_example
+ML210,GPX4,MDA-MB-468,Breast Cancer,Triple-negative,0.0640,0.9768,success,synthetic_teaching_example
+ML210,GPX4,MDA-MB-453,Breast Cancer,HER2-enriched,0.8300,0.9684,success,synthetic_teaching_example
+RSL3,GPX4,MCF-7,Breast Cancer,Luminal A,1.7200,0.9892,success,synthetic_teaching_example
+RSL3,GPX4,MDA-MB-231,Breast Cancer,Triple-negative,0.0470,0.9916,success,synthetic_teaching_example
+RSL3,GPX4,MDA-MB-468,Breast Cancer,Triple-negative,0.0120,0.9853,success,synthetic_teaching_example
+RSL3,GPX4,MDA-MB-453,Breast Cancer,HER2-enriched,0.3150,0.9637,success,synthetic_teaching_example
+FK866,NAMPT,MCF-7,Breast Cancer,Luminal A,0.0280,0.9941,success,synthetic_teaching_example
+FK866,NAMPT,MDA-MB-231,Breast Cancer,Triple-negative,0.2250,0.9729,success,synthetic_teaching_example
+FK866,NAMPT,MDA-MB-468,Breast Cancer,Triple-negative,0.0910,0.9804,success,synthetic_teaching_example
+FK866,NAMPT,MDA-MB-453,Breast Cancer,HER2-enriched,0.4400,0.9518,success,synthetic_teaching_example
+Olaparib,PARP1/PARP2,MCF-7,Breast Cancer,Luminal A,8.6000,0.9452,success,synthetic_teaching_example
+Olaparib,PARP1/PARP2,MDA-MB-231,Breast Cancer,Triple-negative,3.2500,0.9675,success,synthetic_teaching_example
+Olaparib,PARP1/PARP2,MDA-MB-468,Breast Cancer,Triple-negative,1.1800,0.9789,success,synthetic_teaching_example
+Olaparib,PARP1/PARP2,MDA-MB-453,Breast Cancer,HER2-enriched,18.4000,0.9326,success,synthetic_teaching_example
+Paclitaxel,TUBB,MCF-7,Breast Cancer,Luminal A,0.0160,0.9887,success,synthetic_teaching_example
+Paclitaxel,TUBB,MDA-MB-231,Breast Cancer,Triple-negative,0.0350,0.9812,success,synthetic_teaching_example
+Paclitaxel,TUBB,MDA-MB-468,Breast Cancer,Triple-negative,0.0220,0.9924,success,synthetic_teaching_example
+Paclitaxel,TUBB,MDA-MB-453,Breast Cancer,HER2-enriched,0.0610,0.9703,success,synthetic_teaching_example
+Doxorubicin,TOP2A,MCF-7,Breast Cancer,Luminal A,0.3900,0.9756,success,synthetic_teaching_example
+Doxorubicin,TOP2A,MDA-MB-231,Breast Cancer,Triple-negative,0.1650,0.9861,success,synthetic_teaching_example
+Doxorubicin,TOP2A,MDA-MB-468,Breast Cancer,Triple-negative,0.1080,0.9797,success,synthetic_teaching_example
+Doxorubicin,TOP2A,MDA-MB-453,Breast Cancer,HER2-enriched,0.6400,0.9589,success,synthetic_teaching_example

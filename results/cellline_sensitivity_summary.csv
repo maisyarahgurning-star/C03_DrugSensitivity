@@ -1,0 +1,5 @@
+CellLine,MostSensitiveCompound,MostSensitiveIC50_uM,LeastSensitiveCompound,LeastSensitiveIC50_uM,MedianIC50_uM
+MCF-7,Paclitaxel,0.016,Olaparib,8.6,1.055
+MDA-MB-231,Paclitaxel,0.035,Olaparib,3.25,0.1735
+MDA-MB-453,Paclitaxel,0.061,Olaparib,18.4,0.54
+MDA-MB-468,RSL3,0.012,Olaparib,1.18,0.0775

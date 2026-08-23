@@ -1,0 +1,25 @@
+Compound,Target,CellLine,CancerType,Subtype,IC50_uM,R_squared,FitStatus,DataClassification,Log10_IC50,SensitivityRank
+Paclitaxel,TUBB,MCF-7,Breast Cancer,Luminal A,0.016,0.9887,success,synthetic_teaching_example,-1.7958800173440752,1
+FK866,NAMPT,MCF-7,Breast Cancer,Luminal A,0.028,0.9941,success,synthetic_teaching_example,-1.5528419686577808,2
+Doxorubicin,TOP2A,MCF-7,Breast Cancer,Luminal A,0.39,0.9756,success,synthetic_teaching_example,-0.4089353929735008,3
+RSL3,GPX4,MCF-7,Breast Cancer,Luminal A,1.72,0.9892,success,synthetic_teaching_example,0.23552844690754893,4
+ML210,GPX4,MCF-7,Breast Cancer,Luminal A,3.2494,0.9975,success,synthetic_teaching_example,0.5118031761341557,5
+Olaparib,PARP1/PARP2,MCF-7,Breast Cancer,Luminal A,8.6,0.9452,success,synthetic_teaching_example,0.9344984512435677,6
+Paclitaxel,TUBB,MDA-MB-231,Breast Cancer,Triple-negative,0.035,0.9812,success,synthetic_teaching_example,-1.4559319556497243,1
+RSL3,GPX4,MDA-MB-231,Breast Cancer,Triple-negative,0.047,0.9916,success,synthetic_teaching_example,-1.3279021420642825,2
+Doxorubicin,TOP2A,MDA-MB-231,Breast Cancer,Triple-negative,0.165,0.9861,success,synthetic_teaching_example,-0.7825160557860937,3
+ML210,GPX4,MDA-MB-231,Breast Cancer,Triple-negative,0.182,0.9821,success,synthetic_teaching_example,-0.7399286120149252,4
+FK866,NAMPT,MDA-MB-231,Breast Cancer,Triple-negative,0.225,0.9729,success,synthetic_teaching_example,-0.6478174818886375,5
+Olaparib,PARP1/PARP2,MDA-MB-231,Breast Cancer,Triple-negative,3.25,0.9675,success,synthetic_teaching_example,0.5118833609788744,6
+Paclitaxel,TUBB,MDA-MB-453,Breast Cancer,HER2-enriched,0.061,0.9703,success,synthetic_teaching_example,-1.214670164989233,1
+RSL3,GPX4,MDA-MB-453,Breast Cancer,HER2-enriched,0.315,0.9637,success,synthetic_teaching_example,-0.5016894462103995,2
+FK866,NAMPT,MDA-MB-453,Breast Cancer,HER2-enriched,0.44,0.9518,success,synthetic_teaching_example,-0.3565473235138126,3
+Doxorubicin,TOP2A,MDA-MB-453,Breast Cancer,HER2-enriched,0.64,0.9589,success,synthetic_teaching_example,-0.1938200260161128,4
+ML210,GPX4,MDA-MB-453,Breast Cancer,HER2-enriched,0.83,0.9684,success,synthetic_teaching_example,-0.0809219076239261,5
+Olaparib,PARP1/PARP2,MDA-MB-453,Breast Cancer,HER2-enriched,18.4,0.9326,success,synthetic_teaching_example,1.2648178230095364,6
+RSL3,GPX4,MDA-MB-468,Breast Cancer,Triple-negative,0.012,0.9853,success,synthetic_teaching_example,-1.9208187539523751,1
+Paclitaxel,TUBB,MDA-MB-468,Breast Cancer,Triple-negative,0.022,0.9924,success,synthetic_teaching_example,-1.6575773191777938,2
+ML210,GPX4,MDA-MB-468,Breast Cancer,Triple-negative,0.064,0.9768,success,synthetic_teaching_example,-1.193820026016113,3
+FK866,NAMPT,MDA-MB-468,Breast Cancer,Triple-negative,0.091,0.9804,success,synthetic_teaching_example,-1.0409586076789064,4
+Doxorubicin,TOP2A,MDA-MB-468,Breast Cancer,Triple-negative,0.108,0.9797,success,synthetic_teaching_example,-0.9665762445130504,5
+Olaparib,PARP1/PARP2,MDA-MB-468,Breast Cancer,Triple-negative,1.18,0.9789,success,synthetic_teaching_example,0.07188200730612536,6
